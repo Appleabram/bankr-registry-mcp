@@ -1,0 +1,25 @@
+{
+  "name": "bankr-registry-mcp",
+  "version": "1.0.0",
+  "description": "MCP Registry for Bankr Industrial Capability Network. Search 360+ AI agent capabilities: DeFi risk, customs, logistics, compliance, manufacturing, finance. Each capability is payable via x402 (USDC on Base).",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "generate-cards": "node generate-cards.js"
+  },
+  "keywords": [
+    "mcp", "mcp-server", "registry", "capabilities", "x402", "bankr",
+    "defi", "risk", "wallet", "customs", "logistics", "compliance",
+    "manufacturing", "finance", "ai-agent", "agent-tools", "web3",
+    "smart-contract", "kazakhstan", "industrial", "procurement"
+  ],
+  "author": "Bankr Industrial",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
